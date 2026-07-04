@@ -37,3 +37,7 @@ Thumbs.db
 *~
 *.swp
 *.swo
+# Runtime data
+data/
+# Runtime backups
+backups/
