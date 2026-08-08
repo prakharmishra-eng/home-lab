@@ -1,10 +1,7 @@
 services:
   portainer:
-
     image: portainer/portainer-ce:lts
-
     container_name: portainer
-
     restart: unless-stopped
 
     ports:
@@ -13,3 +10,10 @@ services:
     volumes:
       - ${HOMELAB_DATA}/portainer:/data
       - /var/run/docker.sock:/var/run/docker.sock
+
+    networks:
+      - lab-internal
+
+networks:
+  lab-internal:
+    external: true
